@@ -13,8 +13,8 @@ class dog: public animal{
     }
 };
 int main(){
-    dog d1;
-    d1.bark();
-    d1.sound();
+    dog d2;
+    d2.bark();
+    d2.sound();
     return 0;
 }
