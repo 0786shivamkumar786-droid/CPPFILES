@@ -1,12 +1,16 @@
 #include<iostream>
 using namespace std;
-int main (){
-    double a , b;
-    cout <<"enter your first number:";
-    cin>>a;
-    cout<<"enter your second number: ";
-    cin>>b;
-    double sum = a + b;
-    cout <<"sum ="<<sum<<endl;
+
+class fruit{
+public:
+    void taste(){
+        cout<<"fruit taste"<<endl;
+    }
+};
+
+int main(){
+    fruit f;
+    f.taste();
+    cout<<"the fruit is very tasty!"<<endl;
     return 0;
-}
+}             
