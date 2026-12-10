@@ -8,8 +8,13 @@
       "args": [],
       "stopAtEntry": false,
       "externalConsole": true,
+<<<<<<< HEAD
       "cwd": "c:/Users/pc/Documents/ytseries",
       "program": "c:/Users/pc/Documents/ytseries/build/Debug/outDebug",
+=======
+      "cwd": "c:/Users/pc/OneDrive/Documents/loops.vs",
+      "program": "c:/Users/pc/OneDrive/Documents/loops.vs/build/Debug/outDebug",
+>>>>>>> be5230fa516798e620903dd5499a8ce4ac9c833b
       "MIMode": "gdb",
       "miDebuggerPath": "gdb",
       "setupCommands": [
