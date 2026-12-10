@@ -1,16 +1,30 @@
 #include<iostream>
 using namespace std;
-
-class fruit{
-public:
-    void taste(){
-        cout<<"fruit taste"<<endl;
+class camera{
+    public:
+    void pixels(){
+        cout<<"this phone has 50 megapixel camera"<<endl;
     }
 };
+class flash 
+{
+    public:
+    void flashing(){
+        cout<<"this phone has led flash light"<<endl;
 
-int main(){
-    fruit f;
-    f.taste();
-    cout<<"the fruit is very tasty!"<<endl;
-    return 0;
-}             
+    }
+};
+ class phone:public camera,public flash{
+    public:
+    void display(){
+        cout<<"this is a phone"<<endl;
+
+    }
+ };
+ int main(){
+    phone p1;
+    p1.display();
+    p1.pixels();
+    p1.flashing();  
+     return 0;
+ }
