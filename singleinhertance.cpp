@@ -1,6 +1,6 @@
 #include<iostream>
 using namespace std;
-class animal{
+class animal {
     public:
     void sound(){
         cout<<"this animal makes sound"<<endl;
